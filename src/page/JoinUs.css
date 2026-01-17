@@ -1,0 +1,218 @@
+.join-us-section {
+  width: 100%;
+  background-color: #1C304A;
+  padding: 60px 40px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* JOIN US Title */
+.join-us-title {
+  color: #FF9900;
+  font-size: 42px;
+  font-weight: bold;
+  margin: 0 0 50px 0;
+  font-family: Arial, sans-serif;
+  text-align: center;
+}
+
+/* Social Media Cards Container */
+.social-media-cards {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 30px;
+  max-width: 1400px;
+  width: 100%;
+}
+
+/* Individual Social Card */
+.social-card {
+  flex: 1;
+  max-width: 400px;
+  background-color: #ffffff;
+  border-radius: 4px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  display: flex;
+  flex-direction: column;
+}
+
+/* Card Header */
+.card-header {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 15px 20px;
+  font-weight: bold;
+  font-size: 18px;
+  font-family: Arial, sans-serif;
+}
+
+.facebook-header {
+  background-color: #1877F2;
+  color: #ffffff;
+}
+
+.twitter-header {
+  background-color: #1DA1F2;
+  color: #ffffff;
+}
+
+.youtube-header {
+  background-color: #FF0000;
+  color: #ffffff;
+}
+
+.social-icon {
+  width: 24px;
+  height: 24px;
+  flex-shrink: 0;
+}
+
+.header-text {
+  color: #ffffff;
+  font-weight: bold;
+}
+
+/* Card Content */
+.card-content {
+  background-color: #ffffff;
+  width: 100%;
+  overflow: hidden;
+}
+
+/* Facebook Embed */
+.facebook-embed {
+  width: 100%;
+  overflow: hidden;
+}
+
+.facebook-embed iframe {
+  width: 100% !important;
+  border: none;
+}
+
+/* Twitter Embed */
+.twitter-embed {
+  width: 100%;
+  min-height: 500px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #ffffff;
+}
+
+.twitter-embed a {
+  color: #1DA1F2;
+  text-decoration: none;
+  font-family: Arial, sans-serif;
+  font-size: 14px;
+  padding: 20px;
+  text-align: center;
+}
+
+/* YouTube Embed */
+.youtube-embed {
+  width: 100%;
+  height: 500px;
+  position: relative;
+  overflow: hidden;
+}
+
+.youtube-embed iframe {
+  width: 100%;
+  height: 100%;
+  border: none;
+}
+
+/* Responsive Design */
+@media (max-width: 1200px) {
+  .social-media-cards {
+    gap: 25px;
+  }
+  
+  .social-card {
+    max-width: 350px;
+  }
+}
+
+@media (max-width: 968px) {
+  .join-us-section {
+    padding: 50px 30px;
+  }
+  
+  .join-us-title {
+    font-size: 36px;
+    margin-bottom: 40px;
+  }
+  
+  .social-media-cards {
+    flex-wrap: wrap;
+    gap: 25px;
+  }
+  
+  .social-card {
+    max-width: calc(50% - 12.5px);
+    min-width: 300px;
+  }
+  
+  .youtube-embed {
+    padding-bottom: 56.25%;
+  }
+}
+
+@media (max-width: 768px) {
+  .join-us-section {
+    padding: 40px 20px;
+  }
+  
+  .join-us-title {
+    font-size: 32px;
+    margin-bottom: 30px;
+  }
+  
+  .social-media-cards {
+    flex-direction: column;
+    align-items: center;
+  }
+  
+  .social-card {
+    max-width: 100%;
+    width: 100%;
+    max-width: 500px;
+  }
+  
+  .card-header {
+    padding: 12px 18px;
+    font-size: 16px;
+  }
+  
+  .social-icon {
+    width: 20px;
+    height: 20px;
+  }
+}
+
+@media (max-width: 600px) {
+  .join-us-section {
+    padding: 30px 15px;
+  }
+  
+  .join-us-title {
+    font-size: 28px;
+    margin-bottom: 25px;
+  }
+  
+  .card-header {
+    padding: 10px 15px;
+    font-size: 14px;
+  }
+  
+  .social-icon {
+    width: 18px;
+    height: 18px;
+  }
+}

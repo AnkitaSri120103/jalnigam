@@ -1,0 +1,371 @@
+.footer-container {
+  width: 100%;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Top Section - Lighter Blue */
+.footer-top-section {
+  background: linear-gradient(135deg, #5B9BD5 0%, #4A8BC2 100%);
+  padding: 40px 20px 30px;
+  text-align: center;
+}
+
+.important-websites-title {
+  color: #000000;
+  font-size: 24px;
+  font-weight: bold;
+  margin: 0 0 30px 0;
+  font-family: Arial, sans-serif;
+}
+
+/* Logos Carousel */
+.logos-carousel-container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto 20px;
+  overflow: hidden;
+  position: relative;
+}
+
+.logos-carousel {
+  display: flex;
+  transition: transform 0.5s ease-in-out;
+  width: 200%;
+}
+
+.logo-box {
+  flex: 0 0 16.666%;
+  padding: 0 10px;
+  box-sizing: border-box;
+}
+
+@media (max-width: 768px) {
+  .logo-box {
+    flex: 0 0 33.333%;
+  }
+}
+
+@media (max-width: 600px) {
+  .logo-box {
+    flex: 0 0 50%;
+  }
+}
+
+.logo-content {
+  background-color: #ffffff;
+  border: 1px solid #d0d0d0;
+  padding: 15px 10px;
+  text-align: center;
+  font-size: 12px;
+  color: #333333;
+  font-family: Arial, sans-serif;
+  min-height: 80px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 4px;
+}
+
+/* Carousel Dots */
+.carousel-dots {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  border: none;
+  background-color: #9B59B6;
+  cursor: pointer;
+  transition: background-color 0.3s;
+  padding: 0;
+}
+
+.dot.active {
+  background-color: #7D3C98;
+  transform: scale(1.2);
+}
+
+/* Middle Section - Diagonal Divider and Logo */
+.footer-middle-section {
+  position: relative;
+  height: 200px;
+  background: linear-gradient(135deg, #5B9BD5 0%, #2E5C8A 100%);
+  overflow: hidden;
+}
+
+.diagonal-divider {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(135deg, transparent 0%, transparent 45%, #ffffff 45%, #ffffff 55%, transparent 55%, transparent 100%);
+  z-index: 1;
+}
+
+.central-logo-container {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 2;
+  width: 180px;
+  height: 180px;
+}
+
+.central-logo {
+  width: 100%;
+  height: 100%;
+  filter: drop-shadow(0 4px 8px rgba(0, 0, 0, 0.3));
+}
+
+/* Bottom Section - Darker Blue */
+.footer-bottom-section {
+  background-color: #2E5C8A;
+  padding: 40px 20px 30px;
+  text-align: center;
+}
+
+/* Navigation Links */
+.footer-nav-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px 25px;
+  margin-bottom: 30px;
+}
+
+.footer-link {
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 14px;
+  font-family: Arial, sans-serif;
+  transition: color 0.3s;
+}
+
+.footer-link:hover {
+  color: #FFD700;
+  text-decoration: underline;
+}
+
+/* Visitor Counter */
+.visitor-counter {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  background-color: #F78C00;
+  padding: 12px 20px;
+  border-radius: 6px;
+  margin-bottom: 30px;
+  font-family: Arial, sans-serif;
+}
+
+.counter-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.counter-text {
+  color: #000000;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.counter-display {
+  background-color: #000000;
+  color: #ffffff;
+  padding: 6px 12px;
+  border-radius: 4px;
+  font-size: 14px;
+  font-weight: bold;
+  font-family: 'Courier New', monospace;
+  min-width: 80px;
+  text-align: center;
+}
+
+/* Disclaimer Text */
+.footer-disclaimer {
+  color: #ffffff;
+  font-size: 13px;
+  line-height: 1.8;
+  font-family: Arial, sans-serif;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.footer-disclaimer p {
+  margin: 8px 0;
+}
+
+.web-manager-link {
+  color: #4A90E2;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.web-manager-link:hover {
+  text-decoration: underline;
+  color: #5BA3F5;
+}
+
+/* Responsive Design */
+@media (max-width: 968px) {
+  .footer-top-section {
+    padding: 30px 15px 20px;
+  }
+  
+  .important-websites-title {
+    font-size: 20px;
+    margin-bottom: 20px;
+  }
+  
+  .logo-content {
+    font-size: 11px;
+    padding: 12px 8px;
+    min-height: 70px;
+  }
+  
+  .footer-middle-section {
+    height: 160px;
+  }
+  
+  .central-logo-container {
+    width: 150px;
+    height: 150px;
+  }
+  
+  .footer-nav-links {
+    gap: 12px 20px;
+    margin-bottom: 25px;
+  }
+  
+  .footer-link {
+    font-size: 13px;
+  }
+  
+  .visitor-counter {
+    padding: 10px 18px;
+    margin-bottom: 25px;
+  }
+  
+  .footer-disclaimer {
+    font-size: 12px;
+  }
+}
+
+@media (max-width: 768px) {
+  .footer-top-section {
+    padding: 25px 10px 15px;
+  }
+  
+  .important-websites-title {
+    font-size: 18px;
+  }
+  
+  .logo-box {
+    flex: 0 0 33.333%;
+  }
+  
+  .logos-carousel {
+    width: 200%;
+  }
+  
+  .footer-middle-section {
+    height: 140px;
+  }
+  
+  .central-logo-container {
+    width: 130px;
+    height: 130px;
+  }
+  
+  .footer-nav-links {
+    flex-direction: column;
+    gap: 10px;
+    margin-bottom: 20px;
+  }
+  
+  .footer-link {
+    font-size: 12px;
+  }
+  
+  .visitor-counter {
+    flex-direction: column;
+    gap: 8px;
+    padding: 10px 15px;
+  }
+  
+  .counter-text {
+    font-size: 12px;
+  }
+  
+  .counter-display {
+    font-size: 12px;
+    padding: 5px 10px;
+  }
+  
+  .footer-disclaimer {
+    font-size: 11px;
+    padding: 0 10px;
+  }
+}
+
+@media (max-width: 600px) {
+  .logo-box {
+    flex: 0 0 50%;
+  }
+  
+  .logos-carousel {
+    width: 150%;
+  }
+  
+  .footer-middle-section {
+    height: 120px;
+  }
+  
+  .central-logo-container {
+    width: 110px;
+    height: 110px;
+  }
+  
+  .counter-display {
+    min-width: 70px;
+  }
+}
+
+.logo-content {
+  background-color: #ffffff;
+  border: 1px solid #d0d0d0;
+  padding: 10px;
+  text-align: center;
+  font-size: 12px;
+  color: #333333;
+  font-family: Arial, sans-serif;
+  min-height: 90px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  border-radius: 4px;
+}
+
+.logo-image {
+  max-width: 100%;
+  height: 40px;
+  object-fit: contain;
+}
+
+.logo-text {
+  font-size: 11px;
+  font-weight: 600;
+  color: #000;
+}
+

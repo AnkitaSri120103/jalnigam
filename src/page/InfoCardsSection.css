@@ -1,0 +1,215 @@
+.info-cards-section {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 30px;
+  padding: 60px 40px;
+  background-color: #ffffff;
+  min-height: 500px;
+  position: relative;
+}
+
+/* Individual Card */
+.info-card {
+  flex: 1;
+  max-width: 400px;
+  background-color: #ffffff;
+  border: 1px solid #e0e0e0;
+  border-radius: 0;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+  position: relative;
+  overflow: hidden;
+}
+
+/* Orange-red vertical stripe on right edge */
+.info-card::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 3px;
+  height: 100%;
+  background-color: #ff6600;
+  z-index: 1;
+}
+
+/* Card Header - Dark Blue */
+.card-header {
+  background-color: #1a3674;
+  padding: 18px 20px;
+  text-align: center;
+}
+
+.card-header h2 {
+  color: #ffffff;
+  font-size: 20px;
+  font-weight: bold;
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+/* Card Content - White */
+.card-content {
+  background-color: #ffffff;
+  padding: 20px;
+  border: 1px solid #e0e0e0;
+  border-top: none;
+  min-height: 300px;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Card Item */
+.card-item {
+  display: flex;
+  gap: 15px;
+  padding: 15px 0;
+  align-items: flex-start;
+}
+
+/* Item Icon - Bell icon on light blue-gray background */
+.item-icon {
+  flex-shrink: 0;
+  width: 40px;
+  height: 40px;
+  background-color: #e8f0f8;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 4px;
+}
+
+.item-icon svg {
+  width: 24px;
+  height: 24px;
+}
+
+/* Item Content */
+.item-content {
+  flex: 1;
+}
+
+.item-title {
+  color: #333333;
+  font-size: 16px;
+  font-weight: 600;
+  margin: 0 0 8px 0;
+  line-height: 1.4;
+  font-family: Arial, sans-serif;
+}
+
+.item-details {
+  color: #666666;
+  font-size: 13px;
+  margin: 0 0 6px 0;
+  font-family: Arial, sans-serif;
+}
+
+.item-date {
+  color: #666666;
+  font-size: 13px;
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+.item-date strong {
+  font-weight: bold;
+  color: #333333;
+}
+
+/* Item Divider */
+.item-divider {
+  height: 1px;
+  background-color: #e0e0e0;
+  margin: 0;
+}
+
+/* View More Link */
+.view-more-link {
+  margin-top: auto;
+  padding-top: 15px;
+  padding-bottom: 5px;
+}
+
+.view-more-link a {
+  color: #1a3674;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 500;
+  font-family: Arial, sans-serif;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  transition: color 0.2s;
+}
+
+.view-more-link a:hover {
+  color: #0d1f3d;
+  text-decoration: underline;
+}
+
+.view-more-link .arrow {
+  color: #1a3674;
+  font-size: 12px;
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+  .info-cards-section {
+    gap: 25px;
+    padding: 50px 30px;
+  }
+  
+  .info-card {
+    max-width: 350px;
+  }
+}
+
+@media (max-width: 968px) {
+  .info-cards-section {
+    flex-direction: column;
+    align-items: center;
+    padding: 40px 30px;
+  }
+  
+  .info-card {
+    max-width: 100%;
+    width: 100%;
+  }
+  
+  .card-content {
+    min-height: auto;
+  }
+}
+
+@media (max-width: 600px) {
+  .info-cards-section {
+    padding: 30px 20px;
+    gap: 20px;
+  }
+  
+  .card-header {
+    padding: 15px;
+  }
+  
+  .card-header h2 {
+    font-size: 18px;
+  }
+  
+  .card-content {
+    padding: 15px;
+  }
+  
+  .card-item {
+    padding: 12px 0;
+  }
+  
+  .item-title {
+    font-size: 15px;
+  }
+  
+  .item-details,
+  .item-date {
+    font-size: 12px;
+  }
+}
